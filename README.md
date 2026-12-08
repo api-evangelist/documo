@@ -89,6 +89,29 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Documo Agentic Access](https://apis.io/agentic-access/documo/documo-agentic-access/)
 
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/documo/documo-account/)
+- [CreateWebhookRequest](https://apis.io/schemas/documo/documo-create-webhook-request/)
+- [DeleteResult](https://apis.io/schemas/documo/documo-delete-result/)
+- [Fax](https://apis.io/schemas/documo/documo-fax/)
+- [FaxList](https://apis.io/schemas/documo/documo-fax-list/)
+- [FaxNumber](https://apis.io/schemas/documo/documo-fax-number/)
+- [NumberList](https://apis.io/schemas/documo/documo-number-list/)
+- [ProvisionNumberRequest](https://apis.io/schemas/documo/documo-provision-number-request/)
+- [ResendFaxRequest](https://apis.io/schemas/documo/documo-resend-fax-request/)
+- [SendFaxRequest](https://apis.io/schemas/documo/documo-send-fax-request/)
+- [Webhook](https://apis.io/schemas/documo/documo-webhook/)
+- [WebhookList](https://apis.io/schemas/documo/documo-webhook-list/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Documo Context](https://apis.io/jsonld/documo/documo-context/)
+
 #### Collections (5)
 
 Postman and Open Collection request collections.
@@ -98,6 +121,12 @@ Postman and Open Collection request collections.
 - [Documo Account Fax API](https://apis.io/collections/documo/open-documo-fax-api/)
 - [Documo Account Numbers API](https://apis.io/collections/documo/open-documo-numbers-api/)
 - [Documo Account Webhooks API](https://apis.io/collections/documo/open-documo-webhooks-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Documo API Rules](https://apis.io/rules/documo/documo-rules/)
 
 #### Security (3)
 
@@ -131,22 +160,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.documo.com/)
 - [Documentation](https://docs.documo.com/)
+- [Sign up](https://www.documo.com/signup-form/)
 - [Blog](https://www.documo.com/blog/feed/)
+- [Compliance](https://www.documo.com/our-solution/)
+- [Status](https://status.documo.com/)
 
 ## API Evangelist rating
 
-**Kin Score 29.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 51.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 73.2 |
+| Contract quality | 58.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 15.8 |
+| Access clarity | 17.0 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 30.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -156,8 +188,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -169,8 +201,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/documo/](https://apis.io/providers/documo/).
 
