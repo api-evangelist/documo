@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Documo (mFax) is a cloud fax and document delivery platform. The Documo REST API lets developers send and receive faxes, provision and manage fax numbers, subscribe to delivery events via webhooks, and manage account resources over a JSON/HTTPS interface secured with an API key.
+Documo provides a cloud‑based fax and document delivery service focused on healthcare organizations. Its REST API enables developers to send, receive, and track faxes, provision and manage inbound fax numbers, and subscribe to real‑time delivery events via webhooks. Built with HIPAA‑compliant security, the platform automates document workflows, integrates with electronic health record systems, and supports secure messaging and e‑signatures, helping providers reduce manual processing and improve patient care efficiency.
 
 **Areas:** Fax · Cloud Fax · Document Delivery · HIPAA · Communications
 
@@ -160,6 +160,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.documo.com/)
 - [Documentation](https://docs.documo.com/)
+- [API reference](https://www.documo.com/fax-api/)
 - [Sign up](https://www.documo.com/signup-form/)
 - [Blog](https://www.documo.com/blog/feed/)
 - [Compliance](https://www.documo.com/our-solution/)
